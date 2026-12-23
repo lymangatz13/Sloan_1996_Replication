@@ -1,0 +1,19 @@
+Parameter,Estimate,Asymptotic standard error
+Panel A: Actual values,,
+g1,0.763,0.004
+g1*,0.922,0.013
+g2,0.826,0.003
+g2*,0.824,0.007
+b,1.821,0.029
+Test: g1 = g1* and g2 = g2*,,
+Likelihood ratio statistic,188.479,
+Marginal significance level,0.000,
+Panel B: Decile rankings,,
+g1,0.557,0.004
+g1*,0.644,0.008
+g2,0.825,0.004
+g2*,0.731,0.008
+b,0.062,0.001
+Test: g1 = g1* and g2 = g2*,,
+Likelihood ratio statistic,191.869,
+Marginal significance level,0.000,

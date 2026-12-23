@@ -1,0 +1,7 @@
+Table,Panel,Test,Ordinary p,Robust p,Answer changes at 0.01
+Table 3,Panel A,g1 = g2,0.000,0.000,No
+Table 3,Panel B,g1 = g2,0.000,0.000,No
+Table 4,Panel A,a1 = a1*,0.024,0.023,No
+Table 4,Panel B,a1 = a1*,0.015,0.006,Yes
+Table 5,Panel A,g1 = g1* and g2 = g2*,0.000,0.000,No
+Table 5,Panel B,g1 = g1* and g2 = g2*,0.000,0.000,No

@@ -1,0 +1,11 @@
+# Licensed CRSP and Compustat data: do not upload
+sloan-firms-*
+sloan-stocks-*
+sloan-sample-*
+sloan-index-*
+sloan-group-returns-*
+
+# Copyrighted papers and temporary files
+*.pdf
+~*
+.ipynb_checkpoints/

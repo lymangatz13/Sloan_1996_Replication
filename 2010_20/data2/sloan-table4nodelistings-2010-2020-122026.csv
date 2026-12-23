@@ -1,0 +1,15 @@
+Parameter,Estimate,Asymptotic standard error
+Panel A: Actual values,,
+a1,0.840,0.003
+a1*,1.021,0.220
+b,0.008,0.005
+Test: a1 = a1*,,
+Likelihood ratio statistic,0.894,
+Marginal significance level,0.345,
+Panel B: Decile rankings,,
+a1,0.829,0.004
+a1*,0.780,0.016
+b,0.062,0.004
+Test: a1 = a1*,,
+Likelihood ratio statistic,10.510,
+Marginal significance level,0.001,
