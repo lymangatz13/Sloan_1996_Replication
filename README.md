@@ -1,4 +1,4 @@
-# Sloan (1996) replication: README
+# Sloan (1996) Replication
 
 This project replicates Tables 1–6 and Figures 1–2 of Sloan (1996) for fiscal years 1962–1991, and repeats them for 2010–2020. A `Final Report.docx` was produced to summarize my finding and intuition.
 
